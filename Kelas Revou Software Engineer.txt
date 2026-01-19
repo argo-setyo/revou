@@ -1,0 +1,26 @@
+Kelas Revou Software Engineer :
+
+Apa itu software engineering?
+pekerjaan merancang, mengembangkan, menguji, dan memelihara aplikasi dan perangkat lunak
+
+Konsep Utama dalam software engineer :
+
+Abstraction
+Modularity
+Scalability
+Maintainability : mudah diperbaharui dan diperbaiki
+Collaboration
+
+Front-End Development
+
+HTML, CSS, JS
+
+Tools
+
+Visual studio code
+Google Chrome
+Git
+GitHub desktop
+
+
+https://www.canva.com/design/DAGfcm9T9mc/uxCrb8lxrhHaO2XXVpKvFw/view?utm_content=DAGfcm9T9mc&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h9183224f4e#10
